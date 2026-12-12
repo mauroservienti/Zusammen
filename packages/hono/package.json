@@ -25,7 +25,7 @@
   "devDependencies": {
     "@zusammen/core": "workspace:^",
     "@zusammen/testing": "workspace:^",
-    "hono": "^4.13.12"
+    "hono": "^5.0.0"
   },
   "repository": {
     "type": "git",

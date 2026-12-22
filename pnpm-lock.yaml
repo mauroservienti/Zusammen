@@ -166,6 +166,7 @@ overrides:
   mongoose>mongodb: ^7.7.0
   '@prisma/config>effect': ^3.22.1
   archiver-utils>glob: ^14.0.2
+  mysql2: ^3.25.0
 
 importers:
 
@@ -368,10 +369,10 @@ importers:
         version: link:../testing
       drizzle-orm:
         specifier: ^0.45.4
-        version: 0.45.4(@electric-sql/pglite@0.4.3)(@prisma/client@7.10.1(prisma@7.10.1(@types/node@22.20.8)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3))(@types/pg@8.23.1)(knex@3.3.0(mysql2@3.24.4(@types/node@22.20.8))(pg@8.23.1))(kysely@0.29.9)(mysql2@3.24.4(@types/node@22.20.8))(pg@8.23.1)(postgres@3.4.7)(prisma@7.10.1(@types/node@22.20.8)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))
+        version: 0.45.4(@electric-sql/pglite@0.4.3)(@prisma/client@7.10.1(prisma@7.10.1(@types/node@22.20.8)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3))(@types/pg@8.23.1)(knex@3.3.0(mysql2@3.27.0(@types/node@22.20.8))(pg@8.23.1))(kysely@0.29.9)(mysql2@3.27.0(@types/node@22.20.8))(pg@8.23.1)(postgres@3.4.7)(prisma@7.10.1(@types/node@22.20.8)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))
       knex:
         specifier: ^3.3.0
-        version: 3.3.0(mysql2@3.24.4(@types/node@22.20.8))(pg@8.23.1)
+        version: 3.3.0(mysql2@3.27.0(@types/node@22.20.8))(pg@8.23.1)
       kysely:
         specifier: ^0.29.7
         version: 0.29.9
@@ -386,13 +387,13 @@ importers:
         version: 7.10.1(@types/node@22.20.8)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
       sequelize:
         specifier: ^6.37.8
-        version: 6.37.8(mysql2@3.24.4(@types/node@22.20.8))(pg-hstore@2.3.4)(pg@8.23.1)
+        version: 6.37.8(mysql2@3.27.0(@types/node@22.20.8))(pg-hstore@2.3.4)(pg@8.23.1)
       testcontainers:
         specifier: ^12.2.0
         version: 12.2.3
       typeorm:
         specifier: ^1.1.2
-        version: 1.1.4(mongodb@7.10.0)(mysql2@3.24.4(@types/node@22.20.8))(pg@8.23.1)
+        version: 1.1.4(mongodb@7.10.0)(mysql2@3.27.0(@types/node@22.20.8))(pg@8.23.1)
 
   packages/rabbitmq:
     devDependencies:
@@ -1647,7 +1648,7 @@ packages:
       gel: '>=2'
       knex: '*'
       kysely: '*'
-      mysql2: '>=2'
+      mysql2: ^3.25.0
       pg: '>=8'
       postgres: '>=3'
       prisma: '*'
@@ -2374,15 +2375,11 @@ packages:
     resolution: {integrity: sha512-BsqOzYGVq49JcW2IzoSAxeKYRevb+dGGPPWleOR8Lrlk4igwxu1/9pwSXlByhCb7MVZDrNJFC0IBP5/O5nLYRw==}
     engines: {node: '>= 10.16.0'}
 
-  mysql2@3.24.4:
-    resolution: {integrity: sha512-A2olluVlj0mvgyIRRISMEzXc51m+21mRtcMVjJyIpt2GG98+XrC9m9HzsqcMsX2LcnfccJvY5NB22g8fENBnOA==}
+  mysql2@3.27.0:
+    resolution: {integrity: sha512-KpQtTHxL5zxnAgkxeTGxqD7IJozLIXleWLXw814ic07jY/+1N6r2CFjdvzdwGmN8hmKRbkFzWSPigEhpubliLw==}
     engines: {node: '>= 8.0'}
     peerDependencies:
       '@types/node': '>= 8'
-
-  named-placeholders@1.1.6:
-    resolution: {integrity: sha512-Tz09sEL2EEuv5fFowm419c1+a/jSMiBjI9gHxVLrVdbUkkNUUfjsVYs9pVZu5oCon/kmRh9TfLEObFtkVxmY0w==}
-    engines: {node: '>=8.0.0'}
 
   nan@2.29.0:
     resolution: {integrity: sha512-GlGk3HIvitbvs+LT3g6XUP1kpirKNvmDFwF/bmo6XNWSb/eYEs/O4bfgIEIXCZ+lIOTS5xNwDvSGMw6FJdAhtA==}
@@ -2836,8 +2833,8 @@ packages:
     resolution: {integrity: sha512-UcjcJOWknrNkF6PLX83qcHM6KHgVKNkV62Y8a5uYDVv9ydGQVwAHMKqHdJje1VTWpljG0WYpCDhrCdAOYH4TWg==}
     engines: {node: '>= 10.x'}
 
-  sql-escaper@1.5.2:
-    resolution: {integrity: sha512-6CKD38c31SENivxOADeMNLdukOnUxUcflKtzVWzace7Riv1v7cAEym5Cx9Q7gYZ3ezIJI7ZpqecQq8cqNeSSFg==}
+  sql-escaper@1.10.5:
+    resolution: {integrity: sha512-DotNgN3M23/3vqZnryYwphKRx5gzKLgc/9jVQ73ZaD3JkgTvqLJh2dc+pXH//EbLbvORU9ibedWFbKUN389EFg==}
     engines: {bun: '>=1.0.0', deno: '>=2.0.0', node: '>=12.0.0'}
 
   sql-highlight@6.1.0:
@@ -3004,7 +3001,7 @@ packages:
       ioredis: ^5.0.4 || ^6.0.0
       mongodb: ^7.0.0
       mssql: ^12.0.0
-      mysql2: ^3.15.3
+      mysql2: ^3.25.0
       oracledb: ^6.3.0 || ^7.0.0 || ^26.0.0
       pg: ^8.5.1
       pg-native: ^3.0.0
@@ -4441,14 +4438,14 @@ snapshots:
 
   dottie@2.0.7: {}
 
-  drizzle-orm@0.45.4(@electric-sql/pglite@0.4.3)(@prisma/client@7.10.1(prisma@7.10.1(@types/node@22.20.8)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3))(@types/pg@8.23.1)(knex@3.3.0(mysql2@3.24.4(@types/node@22.20.8))(pg@8.23.1))(kysely@0.29.9)(mysql2@3.24.4(@types/node@22.20.8))(pg@8.23.1)(postgres@3.4.7)(prisma@7.10.1(@types/node@22.20.8)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)):
+  drizzle-orm@0.45.4(@electric-sql/pglite@0.4.3)(@prisma/client@7.10.1(prisma@7.10.1(@types/node@22.20.8)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3))(@types/pg@8.23.1)(knex@3.3.0(mysql2@3.27.0(@types/node@22.20.8))(pg@8.23.1))(kysely@0.29.9)(mysql2@3.27.0(@types/node@22.20.8))(pg@8.23.1)(postgres@3.4.7)(prisma@7.10.1(@types/node@22.20.8)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)):
     optionalDependencies:
       '@electric-sql/pglite': 0.4.3
       '@prisma/client': 7.10.1(prisma@7.10.1(@types/node@22.20.8)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3)
       '@types/pg': 8.23.1
-      knex: 3.3.0(mysql2@3.24.4(@types/node@22.20.8))(pg@8.23.1)
+      knex: 3.3.0(mysql2@3.27.0(@types/node@22.20.8))(pg@8.23.1)
       kysely: 0.29.9
-      mysql2: 3.24.4(@types/node@22.20.8)
+      mysql2: 3.27.0(@types/node@22.20.8)
       pg: 8.23.1
       postgres: 3.4.7
       prisma: 7.10.1(@types/node@22.20.8)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)
@@ -4875,7 +4872,7 @@ snapshots:
     dependencies:
       '@keyv/serialize': 1.1.1
 
-  knex@3.3.0(mysql2@3.24.4(@types/node@22.20.8))(pg@8.23.1):
+  knex@3.3.0(mysql2@3.27.0(@types/node@22.20.8))(pg@8.23.1):
     dependencies:
       colorette: 2.0.19
       commander: 10.0.1
@@ -4892,7 +4889,7 @@ snapshots:
       tarn: 3.1.2
       tildify: 2.0.0
     optionalDependencies:
-      mysql2: 3.24.4(@types/node@22.20.8)
+      mysql2: 3.27.0(@types/node@22.20.8)
       pg: 8.23.1
     transitivePeerDependencies:
       - supports-color
@@ -5057,7 +5054,7 @@ snapshots:
       busboy: 1.6.0
       type-is: 1.6.18
 
-  mysql2@3.24.4(@types/node@22.20.8):
+  mysql2@3.27.0(@types/node@22.20.8):
     dependencies:
       '@types/node': 22.20.8
       aws-ssl-profiles: 1.1.2
@@ -5065,12 +5062,7 @@ snapshots:
       iconv-lite: 0.7.3
       long: 5.3.2
       lru.min: 1.1.5
-      named-placeholders: 1.1.6
-      sql-escaper: 1.5.2
-
-  named-placeholders@1.1.6:
-    dependencies:
-      lru.min: 1.1.5
+      sql-escaper: 1.10.5
 
   nan@2.29.0:
     optional: true
@@ -5233,7 +5225,7 @@ snapshots:
       '@prisma/dev': 0.24.17(typescript@6.0.3)
       '@prisma/engines': 7.10.1
       '@prisma/studio-core': 0.33.0(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      mysql2: 3.24.4(@types/node@22.20.8)
+      mysql2: 3.27.0(@types/node@22.20.8)
       postgres: 3.4.7
     optionalDependencies:
       typescript: 6.0.3
@@ -5437,7 +5429,7 @@ snapshots:
 
   sequelize-pool@7.1.0: {}
 
-  sequelize@6.37.8(mysql2@3.24.4(@types/node@22.20.8))(pg-hstore@2.3.4)(pg@8.23.1):
+  sequelize@6.37.8(mysql2@3.27.0(@types/node@22.20.8))(pg-hstore@2.3.4)(pg@8.23.1):
     dependencies:
       '@types/debug': 4.1.13
       '@types/validator': 13.15.10
@@ -5456,7 +5448,7 @@ snapshots:
       validator: 13.15.35
       wkx: 0.5.0
     optionalDependencies:
-      mysql2: 3.24.4(@types/node@22.20.8)
+      mysql2: 3.27.0(@types/node@22.20.8)
       pg: 8.23.1
       pg-hstore: 2.3.4
     transitivePeerDependencies:
@@ -5529,7 +5521,7 @@ snapshots:
 
   split2@4.2.0: {}
 
-  sql-escaper@1.5.2: {}
+  sql-escaper@1.10.5: {}
 
   sql-highlight@6.1.0: {}
 
@@ -5727,7 +5719,7 @@ snapshots:
       media-typer: 1.1.1
       mime-types: 3.0.2
 
-  typeorm@1.1.4(mongodb@7.10.0)(mysql2@3.24.4(@types/node@22.20.8))(pg@8.23.1):
+  typeorm@1.1.4(mongodb@7.10.0)(mysql2@3.27.0(@types/node@22.20.8))(pg@8.23.1):
     dependencies:
       '@sqltools/formatter': 1.2.5
       ansis: 4.5.0
@@ -5741,7 +5733,7 @@ snapshots:
       yargs: 18.2.0
     optionalDependencies:
       mongodb: 7.10.0
-      mysql2: 3.24.4(@types/node@22.20.8)
+      mysql2: 3.27.0(@types/node@22.20.8)
       pg: 8.23.1
     transitivePeerDependencies:
       - babel-plugin-macros

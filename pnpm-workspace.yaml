@@ -18,3 +18,5 @@ overrides:
   '@prisma/config>effect': ^3.22.1
   # testcontainers needs archiver@7, whose archiver-utils pins glob@10 (GHSA-3g3m-2fjr-6pw4, and minimatch GHSA-g3hv-75wg-m249)
   archiver-utils>glob: ^14.0.2
+  # prisma pins mysql2 3.24.4; not scoped to prisma because ORMs also resolve it as an optional peer (GHSA-f763-mv98-7rv9)
+  mysql2: ^3.25.0

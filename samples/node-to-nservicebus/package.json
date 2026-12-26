@@ -16,7 +16,7 @@
     "@zusammen/nservicebus": "workspace:^",
     "@zusammen/rabbitmq": "workspace:^",
     "express": "^5.2.1",
-    "mongodb": "^7.7.0"
+    "mongodb": "^8.0.0"
   },
   "devDependencies": {
     "@types/express": "^5.0.6"

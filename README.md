@@ -162,10 +162,12 @@ Releases are published by pushing a SemVer tag on `main`: see [releasing](docs/g
 
 Dependabot skips major updates of these on purpose (`.github/dependabot.yml`):
 
-| Dependency    | Pinned to | Why                                                                                 | Revisit when                                                                              |
-| ------------- | --------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| `typescript`  | 6.x       | typescript-eslint doesn't support TypeScript 7 yet                                  | typescript-eslint supports it ([#7](https://github.com/mauroservienti/Zusammen/issues/7)) |
-| `@types/node` | 22.x      | Types of the oldest supported Node.js version, so code can't use APIs Node 22 lacks | Node.js 22 support is dropped                                                             |
+| Dependency                                       | Pinned to | Why                                                                                 | Revisit when                                                                              |
+| ------------------------------------------------ | --------- | ----------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| `typescript`                                     | 6.x       | typescript-eslint doesn't support TypeScript 7 yet                                  | typescript-eslint supports it ([#7](https://github.com/mauroservienti/Zusammen/issues/7)) |
+| `@types/node`                                    | 22.x      | Types of the oldest supported Node.js version, so code can't use APIs Node 22 lacks | Node.js 22 support is dropped                                                             |
+| `prisma`, `@prisma/client`, `@prisma/adapter-pg` | 7.x       | Prisma 8 has no `prisma generate`, and the client and adapter have no 8.x release   | `@zusammen/postgresql/prisma` is migrated to Prisma 8                                     |
+| `mongodb`                                        | 7.x       | Mongoose still uses driver 7, and the tests need both on the same driver            | Mongoose supports driver 8                                                                |
 
 ### Security overrides
 

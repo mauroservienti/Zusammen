@@ -19,6 +19,16 @@ updates:
       # Types of the oldest supported Node.js version (22), so code can't use newer APIs
       - dependency-name: '@types/node'
         update-types: ['version-update:semver-major']
+      # Prisma 8 has no `prisma generate`, and @prisma/client and @prisma/adapter-pg have no 8.x release
+      - dependency-name: prisma
+        update-types: ['version-update:semver-major']
+      - dependency-name: '@prisma/client'
+        update-types: ['version-update:semver-major']
+      - dependency-name: '@prisma/adapter-pg'
+        update-types: ['version-update:semver-major']
+      # Mongoose still uses driver 7, and the MongoDB tests need both on the same driver
+      - dependency-name: mongodb
+        update-types: ['version-update:semver-major']
 
   - package-ecosystem: github-actions
     directory: /

@@ -177,6 +177,7 @@ Dependabot skips major updates of these on purpose (`.github/dependabot.yml`):
 | ---------- | --------- | ------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
 | `effect`   | ^3.22.1   | `@prisma/config` (exactly 3.20.0)                       | [GHSA-7589-6fvf-x4pw](https://github.com/advisories/GHSA-7589-6fvf-x4pw)                                                                                         | Prisma bumps `effect`              |
 | `glob`     | ^14.0.2   | `archiver-utils` (^10), via testcontainers → archiver@7 | [GHSA-3g3m-2fjr-6pw4](https://github.com/advisories/GHSA-3g3m-2fjr-6pw4), and minimatch [GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249) | testcontainers moves to archiver@8 |
+| `mysql2`   | ^3.25.0   | `prisma` (exactly 3.24.4)                               | [GHSA-f763-mv98-7rv9](https://github.com/advisories/GHSA-f763-mv98-7rv9)                                                                                         | Prisma is upgraded to 8            |
 
 ## License
 

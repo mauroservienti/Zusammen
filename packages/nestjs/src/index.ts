@@ -58,7 +58,7 @@ interface HttpRequestWithSession {
 export const Transactional = (): MethodDecorator & ClassDecorator => SetMetadata(TRANSACTIONAL, true);
 
 /** Injects the route's transactional session into a handler parameter. */
-export const CurrentSession = createParamDecorator((_data: unknown, context: ExecutionContext) => {
+export const CurrentSession = createParamDecorator((_data: unknown, context) => {
   return context.switchToHttp().getRequest<HttpRequestWithSession>().transactionalSession;
 });
 
